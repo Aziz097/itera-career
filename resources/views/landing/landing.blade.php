@@ -4,7 +4,7 @@
 
 @section('content')
 
-    <section id="beranda" class="pt-20 sm:pt-24 pb-12 sm:pb-16 lg:pb-20 bg-white relative overflow-hidden">
+    <section id="beranda" class="pt-20 sm:pt-24 pb-12 sm:pb-12 lg:pb-16 bg-white relative overflow-hidden">
         <div
             class="absolute top-0 right-0 w-64 sm:w-96 h-64 sm:h-96 bg-[var(--accent-light)] rounded-full -translate-y-1/2 translate-x-1/2 blur-3xl opacity-50">
         </div>
@@ -12,7 +12,7 @@
             class="absolute bottom-0 left-0 w-48 sm:w-72 h-48 sm:h-72 bg-[var(--accent)] rounded-full translate-y-1/2 -translate-x-1/2 blur-3xl opacity-40">
         </div>
 
-        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 py-10">
             <div class="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
                 <div class="text-center lg:text-left">
                     <div
@@ -315,10 +315,10 @@
                                             <i class="fab fa-whatsapp text-xs"></i>
                                             <span>+62 812-3456-7890</span>
                                         </a>
-                                        <a href="mailto:cdc@itera.ac.id"
+                                        <a href="mailto:karir.alumni@itera.ac.id"
                                             class="flex items-center gap-2 text-xs sm:text-sm text-[var(--text-muted)] group-hover/item:text-white hover:underline transition-colors">
                                             <i class="fas fa-envelope text-xs"></i>
-                                            <span>cdc@itera.ac.id</span>
+                                            <span>karir.alumni@itera.ac.id</span>
                                         </a>
                                     </div>
                                 </div>

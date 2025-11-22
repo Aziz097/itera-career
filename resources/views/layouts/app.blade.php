@@ -442,11 +442,8 @@
                 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div class="flex justify-between items-center h-16">
                         <div class="flex items-center space-x-4">
-                            <div class="w-10 h-10 flex items-center justify-center">
-                                <img src="{{ asset('img/logo.png') }}">
-                            </div>
-                            <div class="text-white">
-                                <h3 class="font-bold text-lg">ITERA CDC</h3>
+                            <div class="flex items-center justify-center">
+                                <img src="{{ asset('img/NAVBAR.svg') }}" alt="ITERA CDC">
                             </div>
                         </div>
 
@@ -804,12 +801,8 @@
             <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 mb-8 sm:mb-12">
                 <div class="sm:col-span-2">
                     <div class="flex items-center space-x-3 sm:space-x-4 mb-4 sm:mb-6">
-                        <div class="w-10 h-10 sm:w-12 sm:h-12 flex items-center justify-center">
-                            <img src="{{ asset('img/logo.png') }}">
-                        </div>
-                        <div>
-                            <h3 class="font-bold text-lg sm:text-xl text-[var(--text-dark)]">ITERA CDC</h3>
-                            <p class="text-xs sm:text-sm text-[var(--text-muted)]">Career Development Center</p>
+                        <div class="flex items-center justify-center">
+                            <img src="{{ asset('img/FOOTER.svg') }}" alt="ITERA CDC" class="w-40 sm:w-48">
                         </div>
                     </div>
                     <p class="text-sm sm:text-base text-[var(--text-muted)] mb-4 sm:mb-6 leading-relaxed max-w-md">
@@ -880,8 +873,8 @@
                         </li>
                         <li class="flex items-center text-xs sm:text-sm text-[var(--text-muted)]">
                             <i class="fas fa-envelope w-4 sm:w-5 mr-2 sm:mr-3 text-[var(--primary)]"></i>
-                            <a href="mailto:cdc@itera.ac.id"
-                                class="hover:text-[var(--primary)] transition-colors">cdc@itera.ac.id</a>
+                            <a href="mailto:karir.alumni@itera.ac.id"
+                                class="hover:text-[var(--primary)] transition-colors">karir.alumni@itera.ac.id</a>
                         </li>
                     </ul>
                 </div>
